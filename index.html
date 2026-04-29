@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sodan | Professionele Dienstverlening</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #0a0f1c;
+  color: white;
+  scroll-behavior: smooth;
+}
+
+/* NAV */
+nav {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  background: rgba(10,15,28,0.8);
+  backdrop-filter: blur(10px);
+  display: flex;
+  justify-content: space-between;
+  padding: 18px 40px;
+  z-index: 1000;
+}
+
+nav b {
+  letter-spacing: 2px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 18px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+nav a:hover {
+  opacity: 1;
+  color: #4cc9f0;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  background: radial-gradient(circle at top, #16213e, #0a0f1c);
+}
+
+.hero h1 {
+  font-size: 60px;
+  margin: 0;
+}
+
+.hero p {
+  font-size: 18px;
+  opacity: 0.8;
+  margin-top: 10px;
+}
+
+.btn {
+  margin-top: 25px;
+  display: inline-block;
+  padding: 14px 28px;
+  background: #4cc9f0;
+  color: black;
+  font-weight: bold;
+  border-radius: 10px;
+  text-decoration: none;
+}
+
+/* SECTIONS */
+section {
+  padding: 100px 40px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* CARDS */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #111a2e;
+  padding: 25px;
+  border-radius: 14px;
+  transition: 0.3s;
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.card.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* TESTIMONIALS */
+.testimonial {
+  background: #0f172a;
+  padding: 20px;
+  border-left: 3px solid #4cc9f0;
+  border-radius: 10px;
+}
+
+/* FORM */
+input, textarea {
+  width: 100%;
+  padding: 14px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: none;
+  background: #111a2e;
+  color: white;
+}
+
+button {
+  padding: 14px;
+  width: 100%;
+  background: #4cc9f0;
+  border: none;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #111a2e;
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+/* WHATSAPP */
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  color: white;
+  padding: 14px 16px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <b>SODAN</b>
+  <div>
+    <a href="#home">Home</a>
+    <a href="#diensten">Diensten</a>
+    <a href="#over">Over ons</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <h1>Sodan</h1>
+  <p>Professionele zzp-dienstverlening als sterk ingespeeld team</p>
+  <a class="btn" href="#contact">Plan een gesprek</a>
+</section>
+
+<!-- DIENSTEN -->
+<section id="diensten">
+  <h2>Diensten</h2>
+  <div class="grid">
+    <div class="card">✔ Projectmatige inzet</div>
+    <div class="card">✔ Langdurige samenwerking</div>
+    <div class="card">✔ Snelle opschaling van werk</div>
+    <div class="card">✔ Direct inzetbaar duo</div>
+  </div>
+</section>
+
+<!-- OVER ONS -->
+<section id="over">
+  <h2>Over Sodan</h2>
+  <p>
+    Sodan is een samenwerkingsverband van twee zelfstandige professionals.
+    Wij werken als één team, waardoor we sneller leveren, beter schakelen
+    en direct inzetbaar zijn zonder inwerktijd en voor langere periodes.
+  </p>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <h2>Wat klanten zeggen</h2>
+  <div class="grid">
+    <div class="testimonial">“Snel schakelen en direct resultaat.”</div>
+    <div class="testimonial">“Echt een ingespeeld team, werkt top samen.”</div>
+    <div class="testimonial">“Geen gedoe, gewoon goed werk geleverd.”</div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact</h2>
+
+  <form onsubmit="event.preventDefault(); alert('Bericht verzonden!');">
+    <input type="text" placeholder="Naam" required>
+    <input type="email" placeholder="Email" required>
+    <textarea rows="5" placeholder="Bericht"></textarea>
+    <button type="submit">Versturen</button>
+  </form>
+</section>
+
+<footer>
+  © 2026 Sodan – Alle rechten voorbehouden
+</footer>
+
+<a class="whatsapp" href="https://wa.me/31612345678" target="_blank">
+  WhatsApp
+</a>
+
+<script>
+const cards = document.querySelectorAll('.card');
+
+window.addEventListener('scroll', () => {
+  cards.forEach(card => {
+    const top = card.getBoundingClientRect().top;
+    if(top < window.innerHeight - 100){
+      card.classList.add('show');
+    }
+  });
+});
+</script>
+
+</body>
+</html>
